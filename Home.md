@@ -28,13 +28,13 @@ http://i.imgur.com/ydKaSAm.gif
 
 El procedimiento establecido para realizar el ejercicio es:
 
-­ Forkear el repositorio del siguiente link
+- ­Forkear el repositorio del siguiente link
 
 https://github.com/halbano/angularExerciseKONA (ver README para entender los
 
 detalles de la estructura del proyecto)
 
-­ Realizar las modificaciones para tener funcional lo requerido por el ejercicio
+- Realizar las modificaciones para tener funcional lo requerido por el ejercicio
 
 ­ Realizar un pull request (https://help.github.com/articles/using­pull­requests/) y colocar el
 
